@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caption Generator</title>
+  <meta name="description" content="Generate punchy captions for socials in different tones, lengths, and with hashtags or emojis." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>✨ Caption Generator</h1>
+      <p>Create catchy captions for Instagram, LinkedIn, X, and more.</p>
+    </header>
+
+    <section class="panel">
+      <div class="grid">
+        <label class="field">
+          <span>Topic / What’s the post about?</span>
+          <textarea id="topic" placeholder="E.g., launching our new eco-friendly water bottle, behind‑the‑scenes of our blast furnace upgrade, weekend trek..."></textarea>
+        </label>
+
+        <div class="row">
+          <label class="field">
+            <span>Tone</span>
+            <select id="tone">
+              <option value="friendly">Friendly</option>
+              <option value="professional">Professional</option>
+              <option value="witty">Witty</option>
+              <option value="inspirational">Inspirational</option>
+              <option value="playful">Playful</option>
+              <option value="poetic">Poetic</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Audience</span>
+            <select id="audience">
+              <option value="general">General</option>
+              <option value="tech">Tech / Engineering</option>
+              <option value="marketing">Marketing</option>
+              <option value="fitness">Fitness</option>
+              <option value="travel">Travel</option>
+              <option value="food">Food</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Length</span>
+            <input id="length" type="range" min="1" max="5" value="3" />
+            <small id="lengthLabel">Medium</small>
+          </label>
+        </div>
+
+        <div class="row">
+          <label class="field">
+            <span>Include keywords (comma‑separated)</span>
+            <input id="keywords" type="text" placeholder="E.g., #sustainability, efficiency, team" />
+          </label>
+
+          <label class="toggle">
+            <input id="emojis" type="checkbox" checked />
+            <span>Add emojis</span>
+          </label>
+
+          <label class="toggle">
+            <input id="hashtags" type="checkbox" checked />
+            <span>Add smart hashtags</span>
+          </label>
+        </div>
+
+        <div class="row actions">
+          <button id="generate" class="primary">Generate</button>
+          <button id="remix">Remix</button>
+          <button id="clear">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Results</h2>
+      <div id="results" class="results"></div>
+    </section>
+
+    <footer class="footer">
+      <span>Built with ♥ — works offline. Drop this folder into Vercel / Netlify / GitHub Pages.</span>
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
